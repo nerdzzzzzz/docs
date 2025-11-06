@@ -15,3 +15,15 @@ Usuários poderão fazer o login com outras plataformas ou com o proprio aplicat
 Um chat geral dentro do grupo, terá um ranking dos estudantes mais ativos durante a existência do grupo. O rankeamento irá funcionar à partir do tempo - a cada 30 minutos 100 pontos. Com um um intensivo de dias, ganhando um multiplicador de x0.25 por dia. Ganha quem tiver mais pontos durante o tempo estipulado.
 
 
+## Tecnologias
+
+# Front-end
+
+- React Native; ---- Deem uma olhada em arquitetura de pasta do react native
+- Tailwind;
+
+# Back-end
+
+- FireBase
+- Google Cloud
+.Net
